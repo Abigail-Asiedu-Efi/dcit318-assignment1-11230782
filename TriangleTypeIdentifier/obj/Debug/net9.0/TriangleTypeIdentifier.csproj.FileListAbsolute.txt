@@ -1,0 +1,15 @@
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/bin/Debug/net9.0/TriangleTypeIdentifier
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/bin/Debug/net9.0/TriangleTypeIdentifier.deps.json
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/bin/Debug/net9.0/TriangleTypeIdentifier.runtimeconfig.json
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/bin/Debug/net9.0/TriangleTypeIdentifier.dll
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/bin/Debug/net9.0/TriangleTypeIdentifier.pdb
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.GeneratedMSBuildEditorConfig.editorconfig
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.AssemblyInfoInputs.cache
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.AssemblyInfo.cs
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.csproj.CoreCompileInputs.cache
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.sourcelink.json
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.dll
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/obj/Debug/net9.0/refint/TriangleTypeIdentifier.dll
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.pdb
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/obj/Debug/net9.0/TriangleTypeIdentifier.genruntimeconfig.cache
+/home/blackabi/dcit318-assignment1-11230782/TriangleTypeIdentifier/obj/Debug/net9.0/ref/TriangleTypeIdentifier.dll
