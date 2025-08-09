@@ -1,0 +1,14 @@
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/bin/Debug/net9.0/GradeCalculator
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/bin/Debug/net9.0/GradeCalculator.deps.json
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/bin/Debug/net9.0/GradeCalculator.runtimeconfig.json
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/bin/Debug/net9.0/GradeCalculator.dll
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/bin/Debug/net9.0/GradeCalculator.pdb
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/obj/Debug/net9.0/GradeCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/obj/Debug/net9.0/GradeCalculator.AssemblyInfoInputs.cache
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/obj/Debug/net9.0/GradeCalculator.AssemblyInfo.cs
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/obj/Debug/net9.0/GradeCalculator.csproj.CoreCompileInputs.cache
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/obj/Debug/net9.0/GradeCalculator.dll
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/obj/Debug/net9.0/refint/GradeCalculator.dll
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/obj/Debug/net9.0/GradeCalculator.pdb
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/obj/Debug/net9.0/GradeCalculator.genruntimeconfig.cache
+/home/blackabi/dcit318-assignment1-11230782/GradeCalculator/obj/Debug/net9.0/ref/GradeCalculator.dll
