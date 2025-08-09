@@ -1,0 +1,15 @@
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.deps.json
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.runtimeconfig.json
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.dll
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/bin/Debug/net9.0/TicketPriceCalculator.pdb
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.AssemblyInfoInputs.cache
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.AssemblyInfo.cs
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.csproj.CoreCompileInputs.cache
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.sourcelink.json
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.dll
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/obj/Debug/net9.0/refint/TicketPriceCalculator.dll
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.pdb
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/obj/Debug/net9.0/TicketPriceCalculator.genruntimeconfig.cache
+/home/blackabi/dcit318-assignment1-11230782/TicketPriceCalculator/obj/Debug/net9.0/ref/TicketPriceCalculator.dll
